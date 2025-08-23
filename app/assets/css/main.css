@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css?family=Arizonia:700|Arizonia:400');
+
+@import "tailwindcss";
+@import "tailwindcss-primeui";
+@import 'primeicons/primeicons.css';
+
+@theme {
+  --font-arizonia: 'Arizonia', cursive;
+
+  /* Secondary Colors */
+  --color-secondary-50: '#eff6ef';
+  --color-secondary-100: '#dfecdf';
+  --color-secondary-200: '#bfd9bf';
+  --color-secondary-300: '#9fc69f';
+  --color-secondary-400: '#7eb47e';
+  --color-secondary-500: '#5ea15e';
+  --color-secondary-600: '#4b814b';
+  --color-secondary-700: '#396039';
+  --color-secondary-800: '#264026';
+  --color-secondary-900: '#132013';
+  --color-secondary-950: '#091009';
+
+  /* Accent Colors */
+  --color-accent-50: '#eff5f0';
+  --color-accent-100: '#dfece1';
+  --color-accent-200: '#bfd9c4';
+  --color-accent-300: '#9fc6a6';
+  --color-accent-400: '#80b389';
+  --color-accent-500: '#609f6b';
+  --color-accent-600: '#4d8056';
+  --color-accent-700: '#396040';
+  --color-accent-800: '#26402b';
+  --color-accent-900: '#132015';
+  --color-accent-950: '#0a100b';
+}
