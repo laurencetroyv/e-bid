@@ -1,6 +1,6 @@
 <template>
-  <div>
-    <NuxtRouteAnnouncer />
-    <NuxtWelcome />
-  </div>
+  <NuxtLayout>
+    <PrimevueToast />
+    <NuxtPage />
+  </NuxtLayout>
 </template>
