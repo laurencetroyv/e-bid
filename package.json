@@ -11,7 +11,7 @@
     "lint:fix": "eslint ./app --fix"
   },
   "dependencies": {
-    "@nuxt/icon": "2.0.0",
+    "@nuxt/icon": "2.1.0",
     "@nuxt/image": "1.11.0",
     "@nuxt/kit": "^4.0.3",
     "@primeuix/themes": "^1.2.3",
